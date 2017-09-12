@@ -3,5 +3,10 @@ this is my attempt at a interior tp/load menu
 
 interiors list so far
 
-{business Offices, bkr clubhouse, bkr warehouse} 
+{ 
+business Offices,
+biker clubhouse,
+biker warehouse 
+} 
+
 more to come!!
